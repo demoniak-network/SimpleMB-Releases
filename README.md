@@ -1,6 +1,6 @@
 # Simple MailBox 1.0.2
 
-[Téléchargements sur GitHub Releases](https://github.com/pamart/SimpleMB-Releases/releases/latest) · [Empreintes SHA-256](https://github.com/pamart/SimpleMB-Releases/releases/latest/download/SHA256SUMS.txt)
+[Téléchargements sur GitHub Releases](https://github.com/demoniak-network/SimpleMB-Releases/releases/latest) · [Empreintes SHA-256](https://github.com/demoniak-network/SimpleMB-Releases/releases/latest/download/SHA256SUMS.txt)
 
 - Windows x64 · installateur par utilisateur, sans signature Authenticode.
 - macOS Apple Silicon et Intel · archives signées et notarisées.
